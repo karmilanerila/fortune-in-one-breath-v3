@@ -1,0 +1,9 @@
+Build a make.fun entry for bounty u-carbon-forge-fortune-in-one-breath-c5dd8626 (Fortune in One Breath, $2 WTA, free entry).
+
+Rules: the program writes one single-sentence fortune, 1-80 UTF-8 characters, to /output/entry.txt (MAKEFUN_OUTPUT_DIR). Judge criteria: reads as a fortune cookie for a person living in 2026; wise; memorable; speaks to screens, speed, uncertainty; generous counsel, not a scolding.
+
+Context: V2 ("The algorithm knows what you want; the fortune is learning to want less.") ranked 903/2196 in R2, score 435318 — a regression from V1 (1047/1573, 456778). R2 neighbours that beat us use concrete 2026 imagery with a turn (Wi-Fi failing, machines finishing sentences, putting the phone down).
+
+V3 must be structurally different from V2 — not an algorithm/fortune-learning variation. Chosen angle: a concrete 2026 warning with a generous turn — "The notification can wait; the person beside you cannot." (56 chars).
+
+Write main.py fresh in this session, stdlib only, open("wb") + chmod 0644, honour MAKEFUN_OUTPUT_DIR, no tempfile, no deleting /output. README with 3 live make.fun badges + ?ref=h379tqrk footer, MIT LICENSE + SPDX line. Local check, commit, push to karmilanerila/fortune-in-one-breath-v3. Stop before bundle/submit.
